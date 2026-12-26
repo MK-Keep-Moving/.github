@@ -1,6 +1,6 @@
 ## <img src="Keep_Moving_Icon_2.png" width="30px"> - Keep Moving
 
-### Keep Moving: <span color=orange;> Wir bleiben nicht stehen, sondern entwickeln uns kontinuierlich weiter. </span>
+### Keep Moving: $${\color{orange} Wir bleiben nicht stehen, sondern entwickeln uns kontinuierlich weiter.}$$
 
 Wir entwickeln digitale Lösungen für die Möbelkiste und teilen unsere Ideen und Entwicklungen mit anderen sozialen Einrichtungen.
 Wir sind im Jahr 2026 aus der Möbelkiste Hamburg entstanden und wollen unsere Anwendungen für alle offen halten.
@@ -8,6 +8,8 @@ Wir sind im Jahr 2026 aus der Möbelkiste Hamburg entstanden und wollen unsere A
 ### Open Source: Wir behalten unser Wissen nicht für uns, sondern teilen es.
 ### Social: Wir entwickeln nicht für Profit, sondern um soziale Arbeit zu unterstützen.
 ### Gemeinsam: Andere können mitmachen, weiterentwickeln und davon profitieren.
+
+$${\color{orange}Welcome \space \color{black}to \space \color{orange}MK}$$
 
 <!--
 
