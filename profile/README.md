@@ -5,9 +5,9 @@
 Wir entwickeln digitale Lösungen für die Möbelkiste und teilen unsere Ideen und Entwicklungen mit anderen sozialen Einrichtungen.
 Wir sind im Jahr 2026 aus der Möbelkiste Hamburg entstanden und wollen unsere Anwendungen für alle offen halten.
 
-### Open Source: Wir behalten unser Wissen nicht für uns, sondern teilen es.
-### Social: Wir entwickeln nicht für Profit, sondern um soziale Arbeit zu unterstützen.
-### Gemeinsam: Andere können mitmachen, weiterentwickeln und davon profitieren.
+### Open Source: $${\color{orange} Wir \space behalten \space unser \space Wissen \space nicht \space für \space uns, \space sondern \space teilen \space es.}$$
+### Social: $${\color{orange} Wir \space entwickeln \space nicht \space für \space Profit, \space sondern \space um \space soziale \space Arbeit \space zu \space unterstützen.}$$
+### Gemeinsam: $${\color{orange} Andere \space können \space mitmachen, \space weiterentwickeln \space und \space davon \space profitieren.}$$
 
 $${\color{orange}Welcome \space \color{black}to \space \color{orange}MK}$$
 
