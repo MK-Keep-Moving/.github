@@ -13,7 +13,7 @@ $${\color{orange}Welcome \space \color{black}to \space \color{orange}MK}$$
 
 <hr>
 
-<div class="background:orange;">
+<div style="background-color:orange;">
 <h1> Anwendungen </h1>
 </div>
 
