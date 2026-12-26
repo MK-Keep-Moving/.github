@@ -14,7 +14,7 @@ $${\color{orange}Welcome \space \color{black}to \space \color{orange}MK}$$
 <hr>
 
 ```diff
-!# Anwendungen
+!<h1> Anwendungen </h1>
 ```
 
 # 1. Zeiterfassung - Erfassung der Arbeitszeiten der Mitarbeiter.
