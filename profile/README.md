@@ -1,4 +1,4 @@
-## <img src="Keep_Moving_Icon_4_500x500.png" width="50px"> MK - Keep Moving
+## <img src="Keep_Moving_Icon_4_500x500.png" width="20px" style="margin-right:100px;"> Keep Moving
 
 Wir bleiben nicht stehen, sondern entwickeln uns kontinuierlich weiter.
 
