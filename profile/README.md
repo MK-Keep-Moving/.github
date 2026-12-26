@@ -11,11 +11,9 @@ Wir sind im Jahr 2026 aus der Möbelkiste Hamburg entstanden und wollen unsere A
 
 $${\color{orange}Welcome \space \color{black}to \space \color{orange}MK}$$
 
-<hr>
+<hr size=5 width=5>
 
-```diff
-!<h1> Anwendungen </h1>
-```
+<h1> Anwendungen </h1>
 
 # 1. Zeiterfassung - Erfassung der Arbeitszeiten der Mitarbeiter.
 
