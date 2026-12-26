@@ -14,7 +14,7 @@ $${\color{orange}Welcome \space \color{black}to \space \color{orange}MK}$$
 <hr>
 
 <div class="background:orange;">
-# Anwendungen
+<h1> Anwendungen </h1>
 </div>
 
 # Zeiterfassung - Erfassung der Arbeitszeiten der Mitarbeiter.
