@@ -13,24 +13,24 @@ $${\color{orange}Welcome \space \color{black}to \space \color{orange}MK}$$
 
 <hr>
 
-# <img src="Keep_Moving_Icon_Zeiterfassung_1.png" width="50px">      - Zeiterfassung
+# Zeiterfassung - Erfassung der Arbeitszeiten der Mitarbeiter.
 
-<table><tr><td><img src="Keep_Moving_Icon_Zeiterfassung_1.png" height="160px"></td><td><img src="Keep_Moving_Logo-Zeiterfassung_3.png" height="160px"></td></tr></table>
+<table><tr><td><img src="Keep_Moving_Icon_Zeiterfassung_1.png" height="100px"></td><td><img src="Keep_Moving_Logo-Zeiterfassung_1.png" height="100px"></td></tr></table>
 <hr>
 
-# <img src="Keep_Moving_Icon_Artikel_1.png" width="50px">      - Artikel 
+# Artikel - Artikeldatenbank zur Aktualisierung eines Wordpress Produkt Kataloges.
 
-<table><tr><td><img src="Keep_Moving_Icon_Artikel_1.png" height="160px"></td><td><img src="Keep_Moving_Logo_Artikel_2.png" height="160px"></td></tr></table>  
+<table><tr><td><img src="Keep_Moving_Icon_Artikel_1.png" height="100px"></td><td><img src="Keep_Moving_Logo_Artikel_2.png" height="100px"></td></tr></table>  
 <hr>
 
-# Logo Beispiele
+# Logo Beispiele - Keep Moving Icons und Logos
 
 <table>
-  <tr><td>Keep Moving</td><td><img src="Keep_Moving_Icon_2.png"></td><td><img src="Keep_Moving_Icon_4_500x500.png"></td></tr>
-  <tr><td>Keep Moving</td><td><img src="Keep_Moving_Icon_5.png"></td><td><img src="Keep_Moving_Logo_1.png"></td></tr>
-  <tr><td>Keep Moving</td><td><img src="Keep_Moving_Icon_6.png"></td><td><img src="Keep_Moving_Logo_6.png"></td></tr>
-  <tr><td>Keep Moving</td><td><img src="Keep_Moving_Icon_7.png"></td><td><img src="Keep_Moving_Logo_7.png"></td></tr>
-  <tr><td>Keep Moving</td><td><img src="mkicon.png"></td><td><img src="mkzelogo.png"></td></tr>
+  <tr><td>Keep Moving</td><td><img src="Keep_Moving_Icon_2.png" height="100px"></td><td><img src="Keep_Moving_Icon_4_500x500.png" height="100px"></td></tr>
+  <tr><td>Keep Moving</td><td><img src="Keep_Moving_Icon_5.png" height="100px"></td><td><img src="Keep_Moving_Logo_1.png" height="100px"></td></tr>
+  <tr><td>Keep Moving</td><td><img src="Keep_Moving_Icon_6.png" height="100px"></td><td><img src="Keep_Moving_Logo_6.png" height="100px"></td></tr>
+  <tr><td>Keep Moving</td><td><img src="Keep_Moving_Icon_7.png" height="100px"></td><td><img src="Keep_Moving_Logo_7.png" height="100px"></td></tr>
+  <tr><td>Keep Moving</td><td><img src="mkicon.png" height="100px"></td><td><img src="mkzelogo.png" height="100px"></td></tr>
 </table>
 
 <!--
