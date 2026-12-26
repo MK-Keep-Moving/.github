@@ -1,7 +1,13 @@
 ## <img src="Keep_Moving_Icon_2.png" width="30px"> - Keep Moving
 
-Wir bleiben nicht stehen, sondern entwickeln uns kontinuierlich weiter.
+### Keep Moving: Wir bleiben nicht stehen, sondern entwickeln uns kontinuierlich weiter.
 
+Wir entwickeln digitale Lösungen für die Möbelkiste und teilen unsere Ideen und Entwicklungen mit anderen sozialen Einrichtungen.
+Wir sind im Jahr 2026 aus der Möbelkiste Hamburg entstanden und wollen unsere Anwendungen für alle offen halten.
+
+### Open Source: Wir behalten unser Wissen nicht für uns, sondern teilen es.
+### Social: Wir entwickeln nicht für Profit, sondern um soziale Arbeit zu unterstützen.
+### Gemeinsam: Andere können mitmachen, weiterentwickeln und davon profitieren.
 
 <!--
 
