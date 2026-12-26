@@ -1,4 +1,4 @@
-## <img src="Keep_Moving_Icon_2.png" width="40px"> - Keep Moving
+## <img src="Keep_Moving_Icon_2.png" width="30px"> - Keep Moving
 
 Wir bleiben nicht stehen, sondern entwickeln uns kontinuierlich weiter.
 
