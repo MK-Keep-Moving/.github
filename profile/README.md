@@ -14,7 +14,7 @@ $${\color{orange}Welcome \space \color{black}to \space \color{orange}MK}$$
 <hr>
 
 
-<h1 style="background-color:orange; border-bottom:4px solid black;"> Anwendungen </h1>
+# $${\backgroundcolor Anwendungen}$$
 
 # 1. Zeiterfassung - Erfassung der Arbeitszeiten der Mitarbeiter.
 
@@ -26,7 +26,7 @@ $${\color{orange}Welcome \space \color{black}to \space \color{orange}MK}$$
 <table><tr><td><img src="Keep_Moving_Icon_Artikel_1.png" height="100px"></td><td><img src="Keep_Moving_Logo_Artikel_2.png" height="100px"></td></tr></table>  
 <hr>
 
-# Logo Beispiele - Keep Moving Icons und Logos
+# "Keep Moving" Icons und Logos
 
 <table>
   <tr><td>Keep Moving Main</td><td><img src="Keep_Moving_Icon_2.png" height="100px"></td><td><img src="Keep_Moving_Icon_4_500x500.png" height="100px"></td></tr>
