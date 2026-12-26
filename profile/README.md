@@ -11,6 +11,18 @@ Wir sind im Jahr 2026 aus der Möbelkiste Hamburg entstanden und wollen unsere A
 
 $${\color{orange}Welcome \space \color{black}to \space \color{orange}MK}$$
 
+<hr>
+## Zeiterfassung
+<img src="Produkte/mkicon.png">
+<img src="Produkte/mkzelogo.png">
+  
+<hr>
+## Artikel
+<img src="Produkte/logos/mk-artikel-icon.png">
+<img src="Produkte/logos/mk-artikel-wortmarke.png">
+  
+<hr>
+
 <!--
 
 **Here are some ideas to get you started:**
