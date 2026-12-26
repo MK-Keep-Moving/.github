@@ -13,17 +13,17 @@ $${\color{orange}Welcome \space \color{black}to \space \color{orange}MK}$$
 
 <hr>
 
-## <img src="mkicon.png" width="30px"> - Zeiterfassung
+## <img src="mkicon.png" width="20px"> - Zeiterfassung
 
-<img src="mkicon.png">
-<img src="mkzelogo.png">
+<img src="mkicon.png" height="200px">
+<img src="mkzelogo.png" height="200px">
   
 <hr>
 
-## <img src="Keep_Moving_Icon_Artikel_1.png"> - Artikel
+## <img src="Keep_Moving_Icon_Artikel_1.png" width="20px"> - Artikel
 
-<img src="Keep_Moving_Icon_Artikel_1.png">
-<img src="Keep_Movin_Logo_Artikel_2.png">
+<img src="Keep_Moving_Icon_Artikel_1.png" height="200px">
+<img src="Keep_Movin_Logo_Artikel_2.png" height="200px">
   
 <hr>
 
