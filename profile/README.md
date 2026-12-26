@@ -1,10 +1,8 @@
-<div style="background-color:black; color:white;">
-
-## MK - Keep Moving
+## <img src="Keep_Moving_Icon_4_500x500.png"> MK - Keep Moving
 
 Wir bleiben nicht stehen, sondern entwickeln uns kontinuierlich weiter.
 
-</div>
+
 <!--
 
 **Here are some ideas to get you started:**
