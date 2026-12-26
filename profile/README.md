@@ -23,7 +23,7 @@ $${\color{orange}Welcome \space \color{black}to \space \color{orange}MK}$$
   
 <hr>
 
-## <img src="Keep_Moving_Icon_Artikel_1.png" width="20px"> - Artikel
+## <img src="Keep_Moving_Icon_Artikel_1.png" width="40px"> - Artikel
 
 <table><tr><td>
 <img src="Keep_Moving_Icon_Artikel_1.png" height="200px"></td><td>
