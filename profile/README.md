@@ -13,19 +13,25 @@ $${\color{orange}Welcome \space \color{black}to \space \color{orange}MK}$$
 
 <hr>
 
-## Zeiterfassung
+## <img src="mkicon.png" width="30px"> - Zeiterfassung
 
-<img src="Produkte/mkicon.png">
-<img src="Produkte/mkzelogo.png">
+<img src="mkicon.png">
+<img src="mkzelogo.png">
   
 <hr>
 
-## Artikel
+## <img src="Keep_Moving_Icon_Artikel_1.png"> - Artikel
 
-<img src="Produkte/logos/mk-artikel-icon.png">
-<img src="Produkte/logos/mk-artikel-wortmarke.png">
+<img src="Keep_Moving_Icon_Artikel_1.png">
+<img src="Keep_Movin_Logo_Artikel_2.png">
   
 <hr>
+
+## Logo Beispiele
+
+<table>
+  <tr><td>Keep Moving</td><td><img src="Keep_Moving_Icon_5.png"></td><td><img src="Keep_Moving_Logo_1.png"></td></tr>
+</table>
 
 <!--
 
