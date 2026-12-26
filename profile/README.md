@@ -13,16 +13,21 @@ $${\color{orange}Welcome \space \color{black}to \space \color{orange}MK}$$
 
 <hr size=5 width=5>
 
-<h1> Anwendungen </h1>
+# Anwendungen
 
-# 1. Zeiterfassung - Erfassung der Arbeitszeiten der Mitarbeiter.
+## 1. Zeiterfassung
 
-<table><tr><td><img src="Keep_Moving_Icon_Zeiterfassung_1.png" height="100px"></td><td><img src="Keep_Moving_Logo-Zeiterfassung_1.png" height="100px"></td></tr></table>
+<table><tr><td><img src="Keep_Moving_Icon_Zeiterfassung_1.png" height="100px"></td><td><img src="Keep_Moving_Logo-Zeiterfassung_1.png" height="100px"></td><td>
+  Erfassung der Arbeitszeiten der Mitarbeiter.
+</td>
+</tr></table>
 <hr>
 
-# 2. Artikel - Artikeldatenbank als Produkt Katalog.
+## 2. Artikel
 
-<table><tr><td><img src="Keep_Moving_Icon_Artikel_1.png" height="100px"></td><td><img src="Keep_Moving_Logo_Artikel_2.png" height="100px"></td></tr></table>  
+<table><tr><td><img src="Keep_Moving_Icon_Artikel_1.png" height="100px"></td><td><img src="Keep_Moving_Logo_Artikel_2.png" height="100px"></td><td>
+  Artikeldatenbank als Produkt Katalog.
+</td></tr></table>  
 <hr>
 
 <!--
