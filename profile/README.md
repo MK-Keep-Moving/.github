@@ -15,16 +15,20 @@ $${\color{orange}Welcome \space \color{black}to \space \color{orange}MK}$$
 
 ## <img src="mkicon.png" width="20px"> - Zeiterfassung
 
+<table><tr><td>
 <img src="mkicon.png" height="200px">
+</td><td>
 <img src="mkzelogo.png" height="200px">
+</td></tr></table>
   
 <hr>
 
 ## <img src="Keep_Moving_Icon_Artikel_1.png" width="20px"> - Artikel
 
-<img src="Keep_Moving_Icon_Artikel_1.png" height="200px">
-<img src="Keep_Movin_Logo_Artikel_2.png" height="200px">
-  
+<table><tr><td>
+<img src="Keep_Moving_Icon_Artikel_1.png" height="200px"></td><td>
+<img src="Keep_Moving_Logo_Artikel_2.png" height="200px">
+</td></tr></table>  
 <hr>
 
 ## Logo Beispiele
